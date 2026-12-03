@@ -1,0 +1,7 @@
+{
+  "origen": "ChestMNIST (NIH, etiquetas text-mined), prueba externa exploratoria",
+  "n": 100,
+  "f1_macro_exploratorio": 0.6269785260610949,
+  "sensibilidad_exploratoria": 0.72,
+  "advertencia": "Las clases y poblaciones no son clínicamente equivalentes al conjunto pediátrico"
+}

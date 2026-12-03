@@ -1,0 +1,22 @@
+{
+  "arquitectura": "resnet18",
+  "umbral": 0.7000000000000001,
+  "test_f1_macro": 0.8851621808143547,
+  "test_precision_neumonia": 0.8721461187214612,
+  "test_sensibilidad_neumonia": 0.9794871794871794,
+  "test_auc": 0.9572266053035283,
+  "test_exactitud_balanceada": 0.8700854700854701,
+  "matriz_confusion": [
+    [
+      178,
+      56
+    ],
+    [
+      8,
+      382
+    ]
+  ],
+  "tamano_test": 624,
+  "hardware": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "dispositivo": "cpu"
+}

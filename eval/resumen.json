@@ -1,0 +1,55 @@
+{
+  "fuentes": [
+    "PneumoniaMNIST 64px (modelo)",
+    "PneumoniaMNIST 224px (visualización)",
+    "ChestMNIST 64px (OOD)"
+  ],
+  "modelo": "resnet18",
+  "metricas_prueba": {
+    "arquitectura": "resnet18",
+    "umbral": 0.7000000000000001,
+    "test_f1_macro": 0.8851621808143547,
+    "test_precision_neumonia": 0.8721461187214612,
+    "test_sensibilidad_neumonia": 0.9794871794871794,
+    "test_auc": 0.9572266053035283,
+    "test_exactitud_balanceada": 0.8700854700854701,
+    "matriz_confusion": [
+      [
+        178,
+        56
+      ],
+      [
+        8,
+        382
+      ]
+    ],
+    "tamano_test": 624,
+    "hardware": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "dispositivo": "cpu"
+  },
+  "evaluacion_externa": {
+    "origen": "ChestMNIST (NIH, etiquetas text-mined), prueba externa exploratoria",
+    "n": 100,
+    "f1_macro_exploratorio": 0.6269785260610949,
+    "sensibilidad_exploratoria": 0.72,
+    "advertencia": "Las clases y poblaciones no son clínicamente equivalentes al conjunto pediátrico"
+  },
+  "latencia": {
+    "pytorch": {
+      "promedio_ms": 13.908070787499582,
+      "p95_ms": 15.448859949856342,
+      "fps_teorico_por_inferencia": 71.9006981830139
+    },
+    "torchscript": {
+      "promedio_ms": 12.73401447497804,
+      "p95_ms": 13.81683864997285,
+      "fps_teorico_por_inferencia": 78.52983063314169
+    },
+    "dispositivo": "cpu"
+  },
+  "auditoria_tecnica_completada": true,
+  "revision_clinica_independiente": false,
+  "revision_visual_tecnica_completada": true,
+  "revision_manual_diagnostica_completada": false,
+  "uso_clinico_autorizado": false
+}

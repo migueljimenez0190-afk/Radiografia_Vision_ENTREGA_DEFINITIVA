@@ -1,0 +1,21 @@
+indice,clase,etiqueta_original,etiqueta_verificada_en_fuente,imagen_identica_a_fuente,etiqueta_coincide_con_fuente,imagen_64x64_formato_valido,sha256,etiqueta_224_coincide,diagnostico_clinico_confirmado
+0,Patrón compatible con neumonía,1,1,True,True,True,3eb89bfd63c90cffe882547f1a2f653d0730f7c8296e9d88852aaabcd163bd30,True,No evaluado
+247,Patrón compatible con neumonía,1,1,True,True,True,f85fd5c630892884eb890b57ada5a2d598b4bddc5af14369996392be3bcc47fb,True,No evaluado
+495,Sin neumonía,0,0,True,True,True,ddcad6c37339cb75a38439b890ed109ccbffc8d3bed5b389ec81ad8501b98826,True,No evaluado
+743,Patrón compatible con neumonía,1,1,True,True,True,58fca70e9249302f632f8780cb906e977c1b960fb54305ce51a2192d90eeaa4e,True,No evaluado
+990,Patrón compatible con neumonía,1,1,True,True,True,83461ef74065abd34403b0f234a11009ab3dca0e5c8e388a33d784fd1dcefa51,True,No evaluado
+1238,Patrón compatible con neumonía,1,1,True,True,True,4fbf956c1db0dafa54b9580c0398c9ba6ffa0eb23dec7f16430ba02759de577d,True,No evaluado
+1486,Sin neumonía,0,0,True,True,True,e04ab41dc69961220b7c7e32353a6980cb70018e04a8095647b91338ae5aee42,True,No evaluado
+1734,Sin neumonía,0,0,True,True,True,198c5283f8f31733624c09d27124a09ecb0a906c0aa1b7718b29cfc6aa607669,True,No evaluado
+1981,Patrón compatible con neumonía,1,1,True,True,True,dc9612196997f92dbee4a59ecb664cd54b5db9584858c68d9535cd7fffb33a12,True,No evaluado
+2229,Patrón compatible con neumonía,1,1,True,True,True,14d2c82b4d6ad8437943871f49eef0349421bc2b2f0bbbc83cc05a55b27fa5a9,True,No evaluado
+2477,Sin neumonía,0,0,True,True,True,4c6ed8c1b841de10d552d1be83a37ca88442123a8573cac79c5d2d0c792ab191,True,No evaluado
+2725,Sin neumonía,0,0,True,True,True,e56937aaf3316d86e4c68a32a59b675c28d082d4ad05899635d495eccbaa930b,True,No evaluado
+2972,Patrón compatible con neumonía,1,1,True,True,True,7008cc52698d2930f37a29110a03e8add1e4c470efe0992f45b1374bdf97f226,True,No evaluado
+3220,Patrón compatible con neumonía,1,1,True,True,True,53ff5fa0acd82dedd51f51ae76ceb1569d318ad3c9284dbcb58a376e26cc544f,True,No evaluado
+3468,Sin neumonía,0,0,True,True,True,4b411404f80927aa3eb76e9f47065a2e3b2d70ac8848e94133ffd59abe43d9e7,True,No evaluado
+3716,Patrón compatible con neumonía,1,1,True,True,True,0ec39c8058f876cf6fd8770d8fcb5ed4c3721ab5bc4e38fc5fd7415c974acf8a,True,No evaluado
+3963,Patrón compatible con neumonía,1,1,True,True,True,1add44bcae48eb5bd1728f43afb21545415e9002a7e3b10a7aaa42c39b5c95a1,True,No evaluado
+4211,Sin neumonía,0,0,True,True,True,70751baef1840f6eca7fdf283c900f244e5a5aaa0d6df10d3c4771044068d46c,True,No evaluado
+4459,Patrón compatible con neumonía,1,1,True,True,True,1f1d296d43829c2b176d06bac23d8a757be5fcfe9c74f32ac6c61930f294764d,True,No evaluado
+4707,Patrón compatible con neumonía,1,1,True,True,True,c79efe32d35150e116bfdcea13ad9ff4f1f8f277ac96f21f945ffeb211b5bfd9,True,No evaluado

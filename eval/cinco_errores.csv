@@ -1,0 +1,6 @@
+indice,real,predicho,probabilidad,tipo
+1,0,1,0.9994521737098694,Falso positivo
+9,0,1,0.9999359846115112,Falso positivo
+28,0,1,0.9893263578414917,Falso positivo
+39,0,1,0.9993841648101807,Falso positivo
+44,0,1,0.9990829229354858,Falso positivo

@@ -1,0 +1,8 @@
+# Dependencias utilizadas por el notebook en Colab; torch y torchvision se obtienen del entorno Colab.
+medmnist==3.0.2
+scikit-learn==1.6.1
+opencv-python-headless==4.11.0.86
+reportlab==4.2.5
+pandas==2.2.2
+numpy==1.26.4
+matplotlib==3.10.0

@@ -1,0 +1,11 @@
+{
+  "cuadros": 900,
+  "radiografias_unicas": 75,
+  "duracion_video_segundos": 75.0,
+  "latencia_inferencia_media_ms": 17.439981432229008,
+  "latencia_inferencia_p95_ms": 23.314417150095323,
+  "fps_inferencia": 57.339510588698474,
+  "fps_procesamiento_y_escritura": 46.225371557836134,
+  "hardware": "cpu",
+  "aclaracion": "Video simulado con radiografías públicas de 224 píxeles; clasificación sobre copia de 64 píxeles; no adquisición clínica continua"
+}

@@ -1,0 +1,13 @@
+{
+  "pytorch": {
+    "promedio_ms": 13.908070787499582,
+    "p95_ms": 15.448859949856342,
+    "fps_teorico_por_inferencia": 71.9006981830139
+  },
+  "torchscript": {
+    "promedio_ms": 12.73401447497804,
+    "p95_ms": 13.81683864997285,
+    "fps_teorico_por_inferencia": 78.52983063314169
+  },
+  "dispositivo": "cpu"
+}

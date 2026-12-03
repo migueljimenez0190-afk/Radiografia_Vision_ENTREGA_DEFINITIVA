@@ -1,0 +1,13 @@
+{
+  "muestras": 20,
+  "distribucion": {
+    "1": 13,
+    "0": 7
+  },
+  "diferencias_etiqueta_respecto_fuente": 0,
+  "diferencias_imagen_respecto_fuente": 0,
+  "imagenes_sin_variacion_o_formato_incorrecto": 0,
+  "porcentaje_errores_tecnicos": 0.0,
+  "correcciones_de_etiqueta": 0,
+  "alcance": "Verificación técnica frente al dataset de origen; sin diagnóstico clínico independiente"
+}
